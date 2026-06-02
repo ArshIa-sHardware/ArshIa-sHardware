@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @ArshIa-sHardware
-- 👀 I’m interested in AI and coding, although I am currently just starting out.
-- 🌱 I’m currently learning about ML models and how to train them, as well as basic Python projects.
+- 👀 I’m interested in AI and medicine.
+- 🌱 I’m currently learning about ML models and how to train them, as well as Python projects.
 - 💞️ I’m looking to collaborate on anything that can help me learn.
 - 📫 How to reach me: arshiasharda@gmail.com
 - 😄 Pronouns: she/her
