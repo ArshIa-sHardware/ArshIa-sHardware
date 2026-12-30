@@ -1,12 +1,11 @@
-- 👋 Hi, I’m @ArshIa-sHardware
-- 👀 I’m interested in AI and medicine.
-- 🌱 I’m currently learning about ML models and how to train them, as well as Python projects.
-- 💞️ I’m looking to collaborate on anything that can help me learn.
-- 📫 How to reach me: arshiasharda@gmail.com
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: NASA put humans on the moon with less power than a modern calculator.
+# Hi, I'm Arshia Sharda
 
-<!---
-ArshIa-sHardware/ArshIa-sHardware is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm interested in AI and medicine. I'm learning how ML models are trained and building Python projects along the way. I'm looking to collaborate on anything that helps me learn.
+
+## Projects
+
+- [tendline](https://github.com/ArshIa-sHardware/tendline): a notebook app where people with Parkinson's and their care partners record sleep, medication timing and symptoms, then prepare for doctor visits.
+- [continuumcare](https://github.com/Korib12/continuumcare): a hackathon prototype where AI agents draft a care plan after a hospital stay and a clinician approves the medication step. Palantir track winner at Los Altos Hacks X.
+- [tox-eval-bench](https://github.com/ArshIa-sHardware/tox-eval-bench): a small study of whether antibody drugs with FDA safety signals expose more aromatic amino acids on their binding loops.
+
+Reach me at arshiasharda@gmail.com. Pronouns: she/her.
